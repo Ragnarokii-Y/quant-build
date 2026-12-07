@@ -1,0 +1,380 @@
+[
+  {
+    "permno": 16024,
+    "ticker": "ARA",
+    "first_ineligible_month": "2021-02-01",
+    "event_date": "2021-01-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1498068/000114036121002096/brhc10019259_8k.htm",
+    "pricing": "ARA common stock was cancelled on January 25 for $11.50 per share in cash.",
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 11.5
+      }
+    ]
+  },
+  {
+    "permno": 18782,
+    "ticker": "PRVL",
+    "first_ineligible_month": "2021-02-01",
+    "event_date": "2021-01-22",
+    "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2021-4",
+    "pricing": "Last traded January 21. Liquid-cash scenario recognizes $22.50 and records the nontransferable CVR separately.",
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 22.5
+      }
+    ],
+    "status": "cash_only_nontransferable_CVR",
+    "excluded_cvr_max_usd": 4,
+    "settlement_source": "https://www.sec.gov/Archives/edgar/data/1714798/000119312521014250/d111806dex99a5b.htm"
+  },
+  {
+    "permno": 19911,
+    "ticker": "NGA",
+    "first_ineligible_month": "2021-06-01",
+    "event_date": "2021-05-06",
+    "source": "https://www.sec.gov/Archives/edgar/data/876661/000087666121000685/ruleprovisionnotice.htm",
+    "pricing": "NYSE stopped NGA on May 7. One LEV share per NGA share, marked at the issuer's USD May month-end figure (May 28 was the last NYSE session in May).",
+    "successor_mark": {
+      "ticker": "LEV",
+      "mark_date": "2021-05-28",
+      "price_usd": 19.07,
+      "ratio": 1
+    },
+    "positions": [
+      {
+        "ticker": "LEV",
+        "usd_per_old_share": 19.07
+      }
+    ],
+    "price_source": "https://s27.q4cdn.com/902820926/files/doc_presentations/2021/06/June-2021-IR-Presentation-%28Website%29-FINAL-v2.pdf#page=14"
+  },
+  {
+    "permno": 38682,
+    "ticker": "RRD",
+    "first_ineligible_month": "2022-03-01",
+    "event_date": "2022-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/29669/000119312522053784/d219453dex991.htm",
+    "pricing": "$10.85 cash. Announced suspension before the February 28 open, before the next formation close.",
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 10.85
+      }
+    ]
+  },
+  {
+    "permno": 76722,
+    "ticker": "STFC",
+    "first_ineligible_month": "2022-04-01",
+    "event_date": "2022-03-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/874977/000114036122007187/brhc10034591_8k.htm",
+    "pricing": "February 28 close remains executable in the simulation. March 1 pre-open closing pays $52.00 cash.",
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 52
+      }
+    ],
+    "timing_source": "https://infomemo.theocc.com/infomemos?number=50117#page=1",
+    "last_trade_source": "https://chartexchange.com/symbol/nasdaq-stfc/historical/"
+  },
+  {
+    "permno": 14433,
+    "ticker": "TACO",
+    "first_ineligible_month": "2022-04-01",
+    "event_date": "2022-03-08",
+    "source": "https://www.sec.gov/Archives/edgar/data/1585583/000158558322000012/taco-20220308.htm",
+    "pricing": "Del Taco acquisition paid $12.51 cash. Already closed by March month-end.",
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 12.51
+      }
+    ],
+    "timing_source": "https://nasdaqtrader.com/TraderNews.aspx?id=eca2022-40"
+  },
+  {
+    "permno": 17795,
+    "ticker": "GSKY",
+    "first_ineligible_month": "2022-04-01",
+    "event_date": "2022-03-29",
+    "source": "https://www.sec.gov/Archives/edgar/data/1712923/000119312522088200/d316838d8k.htm",
+    "pricing": "0.03 GS shares per GSKY share. GS closing mark from the course panel. Approximate fractional interests at the same mark.",
+    "successor_mark": {
+      "ticker": "GS",
+      "permno": 86868,
+      "mark_date": "2022-03-31",
+      "ratio": 0.03
+    },
+    "positions": []
+  },
+  {
+    "permno": 16464,
+    "ticker": "GTYH",
+    "first_ineligible_month": "2022-08-01",
+    "event_date": "2022-07-07",
+    "source": "https://www.sec.gov/Archives/edgar/data/1682325/000110465922077924/tm2220597d1_ex99-1.htm",
+    "pricing": "Closed July 7 for $6.30 in cash and ceased Nasdaq trading.",
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 6.3
+      }
+    ]
+  },
+  {
+    "permno": 13262,
+    "ticker": "CCXI",
+    "first_ineligible_month": "2022-11-01",
+    "event_date": "2022-10-20",
+    "source": "https://nasdaqtrader.com/TraderNews.aspx?id=eca2022-292",
+    "pricing": "Closed in October at $52.00 cash before the next formation.",
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 52
+      }
+    ]
+  },
+  {
+    "permno": 19461,
+    "ticker": "AKUS",
+    "first_ineligible_month": "2023-01-01",
+    "event_date": "2022-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1722271/000119312522296537/d431190d8k.htm",
+    "pricing": "Trading was suspended at 8 p.m. November 30. The month-end closing simulation can hold through December. Recognize $12.50 cash and record the nontransferable CVR separately.",
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 12.5
+      }
+    ],
+    "status": "cash_only_nontransferable_CVR",
+    "excluded_cvr_max_usd": 3
+  },
+  {
+    "permno": 84375,
+    "ticker": "TEN",
+    "first_ineligible_month": "2022-12-01",
+    "event_date": "2022-11-17",
+    "source": "https://www.sec.gov/Archives/edgar/data/1024725/000119312522287303/d190359dex991.htm",
+    "pricing": "Apollo merger closed November 17 for $20.00 cash.",
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 20
+      }
+    ],
+    "timing_source": "https://infomemo.theocc.com/infomemos?number=51373#page=1"
+  },
+  {
+    "permno": 21731,
+    "ticker": "IMGO",
+    "first_ineligible_month": "2023-02-01",
+    "event_date": "2023-01-11",
+    "source": "https://www.sec.gov/Archives/edgar/data/1623715/000119312523006137/d514174d8k.htm",
+    "pricing": "Merck completed the merger in January at $36.00 cash.",
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 36
+      }
+    ]
+  },
+  {
+    "permno": 16939,
+    "ticker": "MAXR",
+    "first_ineligible_month": "2023-06-01",
+    "event_date": "2023-05-03",
+    "source": "https://www.sec.gov/Archives/edgar/data/1121142/000110465923055309/tm2314357d3_8k.htm",
+    "pricing": "$53.00 cash. NYSE confirms May 3 effective before market open.",
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 53
+      }
+    ],
+    "timing_source": "https://www.sec.gov/Archives/edgar/data/876661/000087666123000378/ruleprovisionnotice.htm"
+  },
+  {
+    "permno": 47715,
+    "ticker": "KBAL",
+    "first_ineligible_month": "2023-07-01",
+    "event_date": "2023-06-01",
+    "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2023-300",
+    "pricing": "Nasdaq says May 31 traded through the after-hours close, with merger June 1 before open. $9 cash plus 0.1301 HNI shares at the course panel close. Approximate fractions at the same mark.",
+    "successor_mark": {
+      "ticker": "HNI",
+      "permno": 42439,
+      "mark_date": "2023-06-30",
+      "ratio": 0.1301
+    },
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 9
+      }
+    ],
+    "dividend_source": "https://investors.hnicorp.com/stock-information/dividend-history"
+  },
+  {
+    "permno": 14175,
+    "ticker": "TCFC",
+    "first_ineligible_month": "2023-08-01",
+    "event_date": "2023-07-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/855874/000110465923077421/tm2320407d1_ex99-1.htm",
+    "pricing": "June 30 was the last trading date. Legal conversion effective July 1. Mark 2.3287 SHBI shares at the July course panel close, including fractional interests at that mark.",
+    "successor_mark": {
+      "ticker": "SHBI",
+      "permno": 88970,
+      "mark_date": "2023-07-31",
+      "ratio": 2.3287
+    },
+    "positions": [],
+    "timing_source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2023-370"
+  },
+  {
+    "permno": 90164,
+    "ticker": "GHL",
+    "first_ineligible_month": "2024-01-01",
+    "event_date": "2023-11-30",
+    "source": "https://www.sec.gov/Archives/edgar/data/1282977/000114036123055598/ef20015611_8k.htm",
+    "pricing": "November 30 close used in the simulation. NYSE suspension effective December 1. For a position formed using the final November close, recognize $15.00 in December.",
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 15
+      }
+    ],
+    "timing_source": "https://www.sec.gov/Archives/edgar/data/876661/000087666123000913/ruleprovisionnotice.htm",
+    "last_trade_source": "https://chartexchange.com/symbol/nyse-ghl/historical/"
+  },
+  {
+    "permno": 15654,
+    "ticker": "DSKE",
+    "first_ineligible_month": "2024-05-01",
+    "event_date": "2024-04-01",
+    "source": "https://nasdaqtrader.com/TraderNews.aspx?id=ECA2024-151",
+    "pricing": "TFI conversion in April, $8.30 cash per common share.",
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 8.3
+      }
+    ]
+  },
+  {
+    "permno": 75033,
+    "ticker": "VOXX",
+    "first_ineligible_month": "2025-05-01",
+    "event_date": "2025-04-01",
+    "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2025-154",
+    "pricing": "Trading stopped after the March 31 after-hours session. March close remains eligible and April 1 consideration is $7.50 cash.",
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 7.5
+      }
+    ]
+  },
+  {
+    "permno": 16905,
+    "ticker": "STR",
+    "first_ineligible_month": "2025-09-01",
+    "event_date": "2025-08-19",
+    "source": "https://www.sec.gov/Archives/edgar/data/1602065/000119312525183040/d65540d8k.htm",
+    "pricing": "0.4855 New Viper shares at the course panel close and $0.36 STR dividend (August 14 record, August 19 pay). Former Viper August record date preceded August 19 conversion. Approximate fractions at the same mark.",
+    "successor_mark": {
+      "ticker": "VNOM",
+      "permno": 15139,
+      "mark_date": "2025-08-29",
+      "ratio": 0.4855
+    },
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 0.36
+      }
+    ],
+    "dividend_source": "https://www.sec.gov/Archives/edgar/data/1949543/000162828025037424/str-q22025xex991.htm",
+    "successor_dividend_source": "https://ir.viperenergy.com/static-files/3eb28009-1354-4932-8834-0cb3d3bcc744#page=29"
+  },
+  {
+    "permno": 15456,
+    "ticker": "FL",
+    "first_ineligible_month": "2025-10-01",
+    "event_date": "2025-09-08",
+    "source": "https://www.sec.gov/Archives/edgar/data/850209/000110465925088056/tm2525487d1_8k.htm",
+    "pricing": "Use the $24.00 non-election default, without switching to the stock election using hindsight.",
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 24
+      }
+    ],
+    "timing_source": "https://www.sec.gov/Archives/edgar/data/850209/000087666125000643/ruleprovisionnotice.htm"
+  },
+  {
+    "permno": 75573,
+    "ticker": "ODP",
+    "first_ineligible_month": "2026-01-01",
+    "event_date": "2025-12-10",
+    "source": "https://www.sec.gov/Archives/edgar/data/800240/000119312525314368/d76250d8k.htm",
+    "pricing": "Atlas acquired The ODP Corporation for $28.00 cash in December.",
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 28
+      }
+    ]
+  },
+  {
+    "permno": 92809,
+    "ticker": "FSFG",
+    "first_ineligible_month": "2026-03-01",
+    "event_date": "2026-02-02",
+    "source": "https://classic.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-52",
+    "pricing": "January 30 was the last trading day and remained open through the regular close. 0.85 FRME shares at February's course panel close. FRME March dividend is outside this holding month.",
+    "successor_mark": {
+      "ticker": "FRME",
+      "permno": 75605,
+      "mark_date": "2026-02-27",
+      "ratio": 0.85
+    },
+    "positions": [],
+    "settlement_source": "https://www.sec.gov/Archives/edgar/data/712534/000071253426000013/frme-20260202.htm"
+  },
+  {
+    "permno": 91366,
+    "ticker": "SNCR",
+    "first_ineligible_month": "2026-03-01",
+    "event_date": "2026-02-13",
+    "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-87",
+    "pricing": "Last traded February 12, and $9.00 cash conversion closed February 13.",
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 9
+      }
+    ]
+  },
+  {
+    "permno": 10501,
+    "ticker": "AMWD",
+    "first_ineligible_month": "2026-06-01",
+    "event_date": "2026-05-28",
+    "source": "https://www.sec.gov/Archives/edgar/data/1941365/000119312526243139/d104287d8k.htm",
+    "pricing": "Nasdaq recorded a May 27 halt after hours. Recognize 5.15 MBC shares marked at the course panel's May 29 close. Approximate fractional interests at the same mark.",
+    "successor_mark": {
+      "ticker": "MBC",
+      "permno": 23568,
+      "mark_date": "2026-05-29",
+      "ratio": 5.15
+    },
+    "positions": [],
+    "timing_source": "https://m.nasdaqtrader.com/TraderM.aspx?Halt+Date=05%2F27%2F2026&Halt+Time=19%3A50%3A00.000&Issue+Name=American+Woodmark+Corp&Issue+Symbol=AMWD&Market=NASDAQ&Pause+Threshold+Price=&Reason+Codes=T12&Resumption+Date=&Resumption+Quote+Time=&Resumption+Trade+Time=&id=HaltDetailsMobile"
+  }
+]
