@@ -11,11 +11,21 @@
 | 组合 | 10 bps 累计净收益 | 最大回撤 | 月均双边成交额占比 |
 | --- | ---: | ---: | ---: |
 | A · Ridge 直选 | 23.79% | −53.52% | 67.35% |
-| B · Huber–Ridge 直选 | 92.68% | −39.43% | 78.58% |
+| B · Huber–Ridge 直选 | 92.69% | −39.43% | 78.58% |
 | C · Ridge 缓冲 | 27.15% | −54.28% | 46.88% |
 | D · Huber–Ridge 缓冲 | 95.46% | −40.19% | 60.19% |
 
 `monthly.csv` 含 0、10、25、50 bps 四档费用的逐月结果，`scorecard.csv` 含同一预测快照的预测统计和组合绩效。10 bps 下，B 相对 A 的月均净收益差为 +0.57 个百分点，95% 区块 Bootstrap 区间为 +0.11 至 +1.18 个百分点。C−A 和 D−B 的月均净收益差区间均跨过零，两种缓冲组合的平均双边成交额均下降。
+
+## 展示数据与归因
+
+[交互演示](../../../../ai_studio_code.html) 的年度 Rank IC 按样本外持有月取均值。每月对预测与实际超额收益分别计算平均秩，再计算相关系数。2026 年仅覆盖 1–8 月。
+
+D 组按 10 bps 计费，68 个月共 10,200 个持仓记录，涉及 1,283 只股票。使用 `evaluate.py` 的 `D_own_prefix` 结果。
+
+- 按 PERMNO 汇总月度加权个股超额收益。前五只股票 ENVA、AD、HOV、TDS、DBI 占全部正贡献之和的 4.54%。
+- 扣费后跑赢现金的月份为 33 个。2021 年 2 月、2023 年 1 月和 2023 年 7 月占正月度净超额收益之和的 19.26%。
+- 两项占比均按算术贡献计算。累计净总收益按月复利计算。演示保留 PR #10 的全部 1,283 个个股贡献值和 2023 年 1 月的 150 个匿名收益值，另列 68 个月的月度净超额收益。
 
 ## 事件与估值
 
@@ -31,6 +41,12 @@
 python work/repair/c-backtest/pr7-68-month/build_settlements.py --panel chars_final_with_names.parquet --output work/results/settlements.pr7.json
 python work/code/backtest.py --predictions work/results/predictions.parquet --corporate-actions work/results/settlements.pr7.json --output work/results
 python work/code/evaluate.py --output work/results --mode oos
+```
+
+完成上述步骤后，可运行以下核对脚本。它会比较逐月结果与本目录发布的两张表，核对个股归因和回测、验证年度预处理后的预测，并输出图表的汇总数据。需要本地课程面板和组内预测文件。
+
+```bash
+python work/repair/c-backtest/pr7-68-month/presentation_checks.py --panel chars_final_with_names.parquet --output work/results
 ```
 
 完整逐股持仓、已解析的结算输入和含逐股贡献的归因底表通过组内渠道交接。
