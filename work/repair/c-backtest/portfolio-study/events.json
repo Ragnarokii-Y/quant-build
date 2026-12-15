@@ -1,0 +1,207 @@
+[
+  {
+    "permno": 90775,
+    "ticker": "THS",
+    "first_ineligible_month": "2026-03-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1320695/000132069526000014/ths-20260211.htm",
+    "positions": null
+  },
+  {
+    "permno": 19198,
+    "ticker": "SWKH",
+    "first_ineligible_month": "2026-05-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1653384/000119312526144599/rway-20260407.htm",
+    "positions": null
+  },
+  {
+    "permno": 89509,
+    "ticker": "XEC",
+    "first_ineligible_month": "2021-11-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1168054/000110465921122062/tm2129003d1_8k.htm",
+    "ratio_source": "https://www.sec.gov/Archives/edgar/data/1168054/000110465921123404/xslF345X03/tm2129281-13_4seq1.xml",
+    "positions": null,
+    "shares": 4.0146,
+    "successor": 76082,
+    "distribution": 0.5,
+    "secondary_source": "https://www.miaxglobal.com/sites/default/files/alert-files/CTRA_distribution_49365.pdf#page=1"
+  },
+  {
+    "permno": 18778,
+    "ticker": "GNOG",
+    "first_ineligible_month": "2022-06-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1768012/000110465922056127/tm2214542d1_8k.htm",
+    "positions": null
+  },
+  {
+    "permno": 15507,
+    "ticker": "SRRA",
+    "first_ineligible_month": "2022-08-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1290149/000119312522187182/d361322d8k.htm",
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 55
+      }
+    ]
+  },
+  {
+    "permno": 77425,
+    "ticker": "USAK",
+    "first_ineligible_month": "2022-10-01",
+    "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2022-240",
+    "positions": null
+  },
+  {
+    "permno": 19410,
+    "ticker": "FMTX",
+    "first_ineligible_month": "2022-11-01",
+    "source": "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=139846",
+    "positions": null
+  },
+  {
+    "permno": 22637,
+    "ticker": "CINC",
+    "first_ineligible_month": "2023-03-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1868734/000119312523047746/d465819d8k.htm",
+    "positions": null
+  },
+  {
+    "permno": 92032,
+    "ticker": "ALBO",
+    "first_ineligible_month": "2023-04-01",
+    "source": "https://www.ipsen.com/press-release/ipsen-completes-acquisition-of-albireo-expanding-the-scope-of-its-rare-disease-portfolio/",
+    "positions": null
+  },
+  {
+    "permno": 14451,
+    "ticker": "CNCE",
+    "first_ineligible_month": "2023-04-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1367920/000119312523060815/d470195d8k.htm",
+    "positions": null
+  },
+  {
+    "permno": 16069,
+    "ticker": "FSTX",
+    "first_ineligible_month": "2023-04-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1566373/000119312523065376/d398766d8k.htm",
+    "positions": null
+  },
+  {
+    "permno": 20870,
+    "ticker": "RXDX",
+    "first_ineligible_month": "2023-07-01",
+    "source": "https://www.merck.com/news/merck-completes-acquisition-of-prometheus-biosciences-inc/",
+    "positions": null
+  },
+  {
+    "permno": 14167,
+    "ticker": "ISEE",
+    "first_ineligible_month": "2023-08-01",
+    "source": "https://newsroom.astellas.com/2023-07-11-Astellas-Completes-Acquisition-of-Iveric-Bio?aff_unique2=c10ciZWQ8&code=c10ciZWQ8",
+    "positions": null
+  },
+  {
+    "permno": 21926,
+    "ticker": "DICE",
+    "first_ineligible_month": "2023-09-01",
+    "source": "https://investor.lilly.com/news-releases/news-release-details/lilly-completes-acquisition-dice-therapeutics",
+    "positions": null
+  },
+  {
+    "permno": 21967,
+    "ticker": "THRN",
+    "first_ineligible_month": "2023-11-01",
+    "source": "https://www.thorne.com/press-releases/l-catterton-completes-acquisition-of-thorne-healthtech-inc",
+    "positions": null
+  },
+  {
+    "permno": 16837,
+    "ticker": "BVH",
+    "first_ineligible_month": "2024-02-01",
+    "source": "https://s27.q4cdn.com/757306400/files/doc_news/2024/01/17/1-16-24-Close-Press-Release_FINAL.pdf#page=1",
+    "positions": null
+  },
+  {
+    "permno": 75860,
+    "ticker": "IMGN",
+    "first_ineligible_month": "2024-03-01",
+    "source": "https://news.abbvie.com/2024-02-12-AbbVie-Completes-Acquisition-of-ImmunoGen",
+    "positions": null
+  },
+  {
+    "permno": 18401,
+    "ticker": "HARP",
+    "first_ineligible_month": "2024-04-01",
+    "source": "https://www.merck.com/news/merck-completes-acquisition-of-harpoon-therapeutics-inc/",
+    "positions": null
+  },
+  {
+    "permno": 14691,
+    "ticker": "CBAY",
+    "first_ineligible_month": "2024-04-01",
+    "source": "https://investors.gilead.com/news/news-details/2024/Gilead-Sciences-Announces-Completion-of-Acquisition-of-CymaBay/default.aspx",
+    "positions": null
+  },
+  {
+    "permno": 19639,
+    "ticker": "INBX",
+    "first_ineligible_month": "2024-06-01",
+    "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2024-246",
+    "positions": null
+  },
+  {
+    "permno": 81666,
+    "ticker": "HA",
+    "first_ineligible_month": "2024-10-01",
+    "source": "https://news.alaskaair.com/company/alaska-airlines-completes-acquisition-of-hawaiian-airlines-expanding-benefits-and-choice-for-travelers/",
+    "positions": null
+  },
+  {
+    "permno": 20834,
+    "ticker": "LBPH",
+    "first_ineligible_month": "2025-01-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1832168/000114036124048133/ef20039392_8k.htm",
+    "positions": [
+      {
+        "permno": null,
+        "usd_per_old_share": 60
+      }
+    ],
+    "secondary_source": "https://www.sec.gov/Archives/edgar/data/1832168/000114036124044580/ny20037200x5_sctot.htm"
+  },
+  {
+    "permno": 13870,
+    "ticker": "CMRX",
+    "first_ineligible_month": "2025-05-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1232524/000119312525087233/d887871d8k.htm",
+    "positions": null
+  },
+  {
+    "permno": 22689,
+    "ticker": "VIGL",
+    "first_ineligible_month": "2025-09-01",
+    "source": "https://www.sanofi.com/en/media-room/press-releases/2025/2025-08-06-05-00-00-3128014",
+    "positions": null
+  },
+  {
+    "permno": 19070,
+    "ticker": "ETNB",
+    "first_ineligible_month": "2025-11-01",
+    "source": "https://nasdaqtrader.com/TraderNews.aspx?id=ECA2025-586",
+    "positions": null
+  },
+  {
+    "permno": 14469,
+    "ticker": "SMLR",
+    "first_ineligible_month": "2026-02-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1554859/000110465926004581/tm263118d3_8k.htm",
+    "positions": null
+  },
+  {
+    "permno": 15286,
+    "ticker": "CDTX",
+    "first_ineligible_month": "2026-02-01",
+    "source": "https://classic.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-2",
+    "positions": null
+  }
+]
