@@ -146,6 +146,7 @@ def _account_path(
     end_allocations: dict[tuple[pd.Timestamp, int], dict[int | str | None, float] | None] | None = None,
     exchange_sales: dict[tuple[pd.Timestamp, int], float] | None = None,
     delayed_sales: dict[pd.Timestamp, dict[str, float]] | None = None,
+    annual_borrow: float = 0.0,
 ) -> list[dict]:
     previous_weights = pd.Series(dtype=float)
     previous_cash = cash_wealth = wealth = peak = 1.0
@@ -187,7 +188,9 @@ def _account_path(
                                     for permno, weight in target.items())
                 traded += sale_notional
                 turnover += sale_notional
-            cost = cost_bps / 10_000.0 * traded
+            short_weight = -float(target[target < 0].sum())
+            borrow = short_weight * annual_borrow / 12
+            cost = cost_bps / 10_000.0 * traded + borrow
             gross = liquid_fraction * summary["standalone_gross_return"] + sale_proceeds - locked_weight
             net = gross - cost
             wealth *= 1.0 + net
@@ -205,6 +208,12 @@ def _account_path(
                 row["status"] = "evaluated"
                 previous_weights = target * (1.0 + total)
                 end_cash = sale_proceeds - cost
+                if short_weight:
+                    end_cash += (liquid_fraction - target.sum()) * (1 + rf)
+                    short_excess = (target * selected.stock_exret).loc[target < 0].sum()
+                    row.update(short_excess_contribution=short_excess,
+                               long_excess_contribution=gross - rf - short_excess,
+                               borrow_cost=borrow)
                 if end_allocations:
                     for permno in target.index:
                         allocation = end_allocations.get((summary["date"], permno))
