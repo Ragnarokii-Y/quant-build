@@ -1,0 +1,17 @@
+{
+  "full_strategies": 39,
+  "months": 68,
+  "reference_paths": 24,
+  "max_linear_prediction_error": 1.5377456252796406e-14,
+  "ledger_wealth_error": {
+    "top150": 5.329070518200751e-15,
+    "dynamic_count": 5.773159728050814e-15,
+    "re_local_rank": 5.773159728050814e-15,
+    "re_momentum": 3.9968028886505635e-15,
+    "re_momentum_cost": 4.884981308350689e-15,
+    "joint_adaptive": 2.220446049250313e-15,
+    "re_momentum_ls_beta": 4.6629367034256575e-15,
+    "h_ls_beta": 1.7763568394002505e-15,
+    "Q2026": 5.551115123125783e-15
+  }
+}
